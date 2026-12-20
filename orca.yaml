@@ -1,0 +1,6 @@
+# Orca workspace configuration for lagueux/ts4mac
+#
+# No workspace setup steps or environment secrets are required yet.
+# Add a deterministic scripts.setup (with set -euo pipefail) or secret names
+# when build tooling or dependencies are introduced.
+setupAgentStartupPolicy: wait-for-setup
